@@ -9,7 +9,7 @@ Mostly I tinker with input devices, hardware control, and custom-tool experiment
 - Learning new languages, systems and workflows  
 
 ## 💡 My toolkit
-`C / C++` · `Python` · `Bash` · `Linux` · whatever gets the job done
+`C / C++` · `Python` · `React.Js` · `Node.Js` · whatever gets the job done
 
 ## 🔎 Projects & experiments
 - A recent project that reimagines device input — proving that familiar gear doesn’t always mean familiar behavior 😉  
